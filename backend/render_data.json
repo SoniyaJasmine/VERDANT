@@ -1,0 +1,222 @@
+[
+{
+  "model": "categories.category",
+  "pk": 1,
+  "fields": {
+    "name": "Indoor Plants",
+    "slug": "indoor-plants",
+    "description": "Beautiful plants for indoor spaces.",
+    "image": "",
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.252Z"
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 2,
+  "fields": {
+    "name": "Succulents",
+    "slug": "succulents",
+    "description": "Small and easy-care succulent plants.",
+    "image": "",
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.307Z"
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 3,
+  "fields": {
+    "name": "Air Purifying Plants",
+    "slug": "air-purifying-plants",
+    "description": "Green plants for a fresher home.",
+    "image": "",
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.318Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "name": "Snake Plant",
+    "slug": "snake-plant",
+    "category": 1,
+    "description": "A stylish, low-maintenance indoor plant that brings natural beauty to your home.",
+    "price": "499.00",
+    "original_price": "699.00",
+    "plant_height": "1–2 feet",
+    "pot_size": "6 inches",
+    "sunlight": "Indirect sunlight",
+    "watering": "Once a week",
+    "maintenance": "Easy",
+    "stock": 13,
+    "main_image": "products/snake-plant.jpg",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.349Z",
+    "updated_at": "2026-12-02T11:51:12.749Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "name": "Monstera Deliciosa",
+    "slug": "monstera-deliciosa",
+    "category": 1,
+    "description": "A tropical statement plant known for its beautiful split leaves.",
+    "price": "899.00",
+    "original_price": "1199.00",
+    "plant_height": "2–3 feet",
+    "pot_size": "8 inches",
+    "sunlight": "Bright indirect sunlight",
+    "watering": "Once a week",
+    "maintenance": "Moderate",
+    "stock": 10,
+    "main_image": "products/monstera-deliciosa.jpg",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.366Z",
+    "updated_at": "2026-12-02T11:51:14.003Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "name": "Peace Lily",
+    "slug": "peace-lily",
+    "category": 3,
+    "description": "An elegant flowering indoor plant with beautiful green leaves.",
+    "price": "599.00",
+    "original_price": "799.00",
+    "plant_height": "1–2 feet",
+    "pot_size": "6 inches",
+    "sunlight": "Low to medium indirect light",
+    "watering": "Keep soil slightly moist",
+    "maintenance": "Moderate",
+    "stock": 11,
+    "main_image": "products/peace-lily.jpg",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.383Z",
+    "updated_at": "2026-12-02T11:51:15.724Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "name": "Golden Pothos",
+    "slug": "golden-pothos",
+    "category": 1,
+    "description": "A graceful trailing plant perfect for shelves and hanging planters.",
+    "price": "349.00",
+    "original_price": "449.00",
+    "plant_height": "Trailing vine",
+    "pot_size": "5 inches",
+    "sunlight": "Indirect sunlight",
+    "watering": "Twice a week",
+    "maintenance": "Easy",
+    "stock": 20,
+    "main_image": "products/golden-pothos.jpg",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.395Z",
+    "updated_at": "2026-12-02T11:51:16.365Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "name": "Aloe Vera",
+    "slug": "aloe-vera",
+    "category": 2,
+    "description": "A popular succulent with thick green leaves and minimal watering needs.",
+    "price": "299.00",
+    "original_price": "399.00",
+    "plant_height": "8–12 inches",
+    "pot_size": "5 inches",
+    "sunlight": "Bright indirect sunlight",
+    "watering": "Every 2–3 weeks",
+    "maintenance": "Easy",
+    "stock": 17,
+    "main_image": "products/aloe-vera.jpg",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.408Z",
+    "updated_at": "2026-12-02T11:51:17.497Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "name": "Jade Plant",
+    "slug": "jade-plant",
+    "category": 2,
+    "description": "A charming succulent with thick rounded leaves, ideal for desks and windowsills.",
+    "price": "399.00",
+    "original_price": "549.00",
+    "plant_height": "6–10 inches",
+    "pot_size": "5 inches",
+    "sunlight": "Bright sunlight",
+    "watering": "Every 2 weeks",
+    "maintenance": "Easy",
+    "stock": 12,
+    "main_image": "products/jade-plant.jpg",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.417Z",
+    "updated_at": "2026-12-02T11:51:18.924Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "name": "Areca Palm",
+    "slug": "areca-palm",
+    "category": 3,
+    "description": "A lush tropical palm that adds a refreshing touch to living rooms.",
+    "price": "749.00",
+    "original_price": "999.00",
+    "plant_height": "2–3 feet",
+    "pot_size": "8 inches",
+    "sunlight": "Bright indirect sunlight",
+    "watering": "Twice a week",
+    "maintenance": "Moderate",
+    "stock": 8,
+    "main_image": "products/areca-palm.jpg",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.428Z",
+    "updated_at": "2026-12-02T11:51:20.666Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "name": "ZZ Plant",
+    "slug": "zz-plant",
+    "category": 1,
+    "description": "A resilient indoor plant with glossy leaves, suitable for beginners.",
+    "price": "649.00",
+    "original_price": "849.00",
+    "plant_height": "1–2 feet",
+    "pot_size": "6 inches",
+    "sunlight": "Low to bright indirect light",
+    "watering": "Every 2–3 weeks",
+    "maintenance": "Easy",
+    "stock": 10,
+    "main_image": "products/zz-plant.jpg",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-02T11:38:49.437Z",
+    "updated_at": "2026-12-02T11:51:21.253Z"
+  }
+}
+]
